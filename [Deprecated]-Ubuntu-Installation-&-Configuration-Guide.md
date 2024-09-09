@@ -1,5 +1,3 @@
-![logo](https://assets.ubuntu.com/v1/4e9b777c-ubuntu-orange-on-white.gif)
----
 > About partition:
   Unless you're anticipating huge data sets in the db's, there's no need to partition. Use the whole disk. If this is a home setup, Just make it one big partition, use automatic partitioning as offered during installation. Manual partitioning of Linux is really a relic of the days when hard disks were measured in megabytes, not gigabytes.
 
